@@ -1,1 +1,0 @@
-# Quishing-Detection-A-Comparative-Machine-Learning-Approach-for-Identifying-Phishing-QR-Codes
