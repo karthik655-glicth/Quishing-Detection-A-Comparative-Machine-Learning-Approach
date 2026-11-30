@@ -1,8 +1,5 @@
 # Quishing Detection: A Comparative Machine Learning Approach for Identifying Phishing QR Codes
 
-Course: CS4431 – Machine Learning for Cyber Security, RV University  
-Team: Karthik S M (1RVU23CSE215), Amogh L (1RVU23CSE043)
-
 Quishing is QR-code phishing: a malicious link is hidden inside a QR code, so text-based email filters
 cannot see it. This project classifies QR codes as **phishing (1)** or **benign (0)** directly from the QR
 image (a 69x69 binary module matrix), without decoding or visiting the embedded link.
